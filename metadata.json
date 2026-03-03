@@ -1,0 +1,5 @@
+{
+  "name": "AI Story Generator",
+  "description": "A creative writing tool that uses Gemini AI to generate stories based on genre, character, and length preferences.",
+  "requestFramePermissions": []
+}
